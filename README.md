@@ -1,0 +1,2 @@
+# hareket
+hız
